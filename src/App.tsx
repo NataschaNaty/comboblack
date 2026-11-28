@@ -1,0 +1,58 @@
+/**
+ * Landing Page de Alta Conversão - Black Friday
+ * Combo Vitalício: Bolos do Zero + Doces de Vitrine (Doces da Naty)
+ */
+
+import React from 'react';
+import { InfiniteTicker } from './components/InfiniteTicker';
+import { HeroSection } from './components/HeroSection';
+import { CoursesSection } from './components/CoursesSection';
+import { ComboOfferSection } from './components/ComboOfferSection';
+import { ComparisonSection } from './components/ComparisonSection';
+import { TestimonialsMarquee } from './components/TestimonialsMarquee';
+import { AboutFounderSection } from './components/AboutFounderSection';
+import { FaqSection } from './components/FaqSection';
+import { Footer } from './components/Footer';
+
+const HOTMART_CHECKOUT_URL = 'https://pay.hotmart.com/H103943890J?off=pt1g1tq0&checkoutMode=10';
+
+export default function App() {
+  const handleOpenCheckout = () => {
+    window.location.href = HOTMART_CHECKOUT_URL;
+  };
+
+  return (
+    <div className="min-h-screen bg-[#09090b] text-[#f4f4f5] font-['Montserrat',sans-serif] selection:bg-pink-500 selection:text-white relative overflow-x-clip">
+      
+      {/* 1. CARROSSEL INFINITO NO TOPO (HERO HEADER) */}
+      <InfiniteTicker />
+
+      <main>
+        {/* 2. HERO SECTION */}
+        <HeroSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* 3. SEÇÃO: OS DOIS CURSOS INCLUÍDOS */}
+        <CoursesSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* 4. SEÇÃO: MOCKUP DO COMBO & ENTREGAS (LISTA DE CHECKOUT) */}
+        <ComboOfferSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* 5. SEÇÃO: TABELA COMPARATIVA "AGORA X DEPOIS" */}
+        <ComparisonSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* 6. SEÇÃO: DEPOIMENTOS (CARROSSEL INFINITO SEM MARGENS INVISÍVEIS) */}
+        <TestimonialsMarquee />
+
+        {/* 7. SEÇÃO: SOBRE A PRODUTORA NATY */}
+        <AboutFounderSection onOpenCheckout={handleOpenCheckout} />
+
+        {/* FAQ - Dúvidas Frequentes */}
+        <FaqSection onOpenCheckout={handleOpenCheckout} />
+      </main>
+
+      {/* 8. RODAPÉ (FOOTER) */}
+      <Footer />
+
+    </div>
+  );
+}
