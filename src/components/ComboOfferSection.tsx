@@ -128,7 +128,7 @@ export const ComboOfferSection: React.FC<ComboOfferSectionProps> = ({ onOpenChec
                   </span>
                 </div>
                 <p className="mt-2 text-xs sm:text-base font-bold text-zinc-200">
-                  Ou <span className="text-white font-extrabold text-base sm:text-xl">R$ 996,14</span> à vista no PIX com liberação instantânea
+                  Ou <span className="text-white font-extrabold text-base sm:text-xl">R$ 997</span> à vista no PIX com liberação instantânea
                 </p>
                 <span className="text-[11px] text-zinc-400 block mt-1">
                   * Parcelamento no cartão de crédito em até 12x. Sem mensalidades ou anuidades.
