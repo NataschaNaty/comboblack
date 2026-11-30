@@ -114,10 +114,11 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
         {/* Versão Mobile / Tablet: Foto da produtora no topo da seção com maior destaque e camada overlay na base */}
         <div className="hero-mobile-layer lg:hidden relative z-20 w-full h-[460px] sm:h-[640px] md:h-[740px] overflow-hidden bg-zinc-950">
           <img
-            src="./assets/aistudio/imagem_naty_black_b98c8f4a.JPG"
+            src="https://lh3.googleusercontent.com/d/1bH_eImtpRrZrvBYWYqI-_dQV_pFuqu9v"
             alt="Natascha - Doces da Naty"
             loading="eager"
             decoding="sync"
+            referrerPolicy="no-referrer"
             className="w-full h-full object-cover object-[center_82%] sm:object-[center_32%] md:object-[center_28%]"
             onError={(e) => {
               (e.currentTarget as HTMLImageElement).src = nataschaHeroImg;
@@ -131,8 +132,9 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
         {/* Versão Desktop: Background Image no lado direito encostada na lateral direita */}
         <div className="hero-desktop-layer hidden lg:flex absolute right-0 top-0 bottom-0 lg:w-[720px] xl:w-[840px] 2xl:w-[940px] pointer-events-none z-0 items-end justify-end overflow-hidden">
           <img
-            src="./assets/aistudio/imagem_naty_black_b98c8f4a.JPG"
+            src="https://lh3.googleusercontent.com/d/1bH_eImtpRrZrvBYWYqI-_dQV_pFuqu9v"
             alt="Natascha - Doces da Naty"
+            referrerPolicy="no-referrer"
             className="h-full w-full max-h-full object-contain object-[right_bottom] opacity-95 scale-[1.32] xl:scale-[1.35] origin-bottom-right translate-y-12 xl:translate-y-25 transition-all duration-700 [mask-image:linear-gradient(to_right,transparent_0%,transparent_12%,black_38%,black_100%)] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,transparent_12%,black_38%,black_100%)]"
             onError={(e) => {
               (e.currentTarget as HTMLImageElement).src = nataschaHeroImg;
